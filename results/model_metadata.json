@@ -1,0 +1,9 @@
+{
+    "model_name": "Tuned Random Forest",
+    "MAE": 263.04750478487574,
+    "RMSE": 473.96434176534507,
+    "MSE": 224642.1972650568,
+    "R2": 0.9427085661973369,
+    "training_rows": 40771,
+    "testing_rows": 7416
+}
